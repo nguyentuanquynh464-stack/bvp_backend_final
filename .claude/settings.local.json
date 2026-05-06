@@ -1,0 +1,32 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx expo *)",
+      "Bash(npx netlify-cli *)",
+      "Bash(npm list *)",
+      "Bash(netlify status *)",
+      "Bash(file /c/Users/Admin/Desktop/code/BVP/BVPSolver/assets/*.png)",
+      "Bash(node -e \"const sharp = require\\('sharp'\\); console.log\\('sharp ok'\\)\")",
+      "Bash(node -e \"require\\('canvas'\\)\")",
+      "Bash(node -e \"require\\('sharp'\\)\")",
+      "Bash(npm install *)",
+      "Bash(sharp --version)",
+      "Bash(npx sharp-cli *)",
+      "Bash(sharp -i icon.svg -o icon.png resize 1024 1024)",
+      "Bash(sharp -i icon.svg -o adaptive-icon.png resize 1024 1024)",
+      "Bash(sharp -i icon.svg -o splash-icon.png resize 1024 1024)",
+      "Bash(sharp -i icon.svg -o favicon.png resize 48 48)",
+      "Bash(sharp -i assets/icon.svg -o dist/icon-192.png resize 192 192)",
+      "Bash(sharp -i assets/icon.svg -o dist/icon-512.png resize 512 512)",
+      "Bash(sharp -i assets/icon.svg -o dist/apple-touch-icon.png resize 180 180)",
+      "Bash(curl -s -H \"Authorization: Bearer nfp_t6UWP478LPKsEdPTvWsw8oiJLBD8p6kBa582\" https://api.netlify.com/api/v1/sites)",
+      "Bash(node -e \"const d=require\\('fs'\\).readFileSync\\('/dev/stdin','utf8'\\); JSON.parse\\(d\\).forEach\\(s=>console.log\\(s.id, s.name, s.url\\)\\)\")",
+      "Bash(python3 -c \"import sys,json; [print\\(s['id'], s['name']\\) for s in json.load\\(sys.stdin\\)]\")",
+      "Bash(cmd /c deploy.bat)",
+      "Bash(node scripts/patch-web.js)"
+    ],
+    "additionalDirectories": [
+      "C:\\Users\\Admin\\Desktop\\code\\BVP\\BVPSolver"
+    ]
+  }
+}
